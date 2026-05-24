@@ -25,7 +25,7 @@ With `CODEOWNERS` set to `@alexanderSolod`, GitHub will request your review on e
 From this folder:
 
 ```bash
-git remote add origin https://github.com/alexanderSolod/book-skills.git
+git remote add origin https://github.com/alexanderSolod/skill-library.git
 git branch -M main
 git add .
 git commit -m "Initial book skills repository"

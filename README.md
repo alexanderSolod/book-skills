@@ -1,4 +1,4 @@
-# Book Skills
+# Skill Library
 
 A public catalog of agent skills distilled from books.
 
@@ -38,8 +38,8 @@ Each skill is self-contained. The only required file is `SKILL.md`.
 Clone the repo and copy the skill folder into your agent's skills directory:
 
 ```bash
-git clone https://github.com/alexanderSolod/book-skills.git
-cp -R book-skills/books/the-elements-of-style/skills/elements-of-style ~/.codex/skills/
+git clone https://github.com/alexanderSolod/skill-library.git
+cp -R skill-library/books/the-elements-of-style/skills/elements-of-style ~/.codex/skills/
 ```
 
 For agents, use the `install_path` field in `catalog.json`.
