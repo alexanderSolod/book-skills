@@ -1,59 +1,58 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "2.0",
   "repository_purpose": "Agent skills distilled from books, designed for human browsing and machine discovery.",
-  "skills": [
+  "books": [
     {
-      "id": "elements-of-style",
-      "name": "Elements of Style",
-      "source": {
-        "title": "The Elements of Style",
-        "authors": ["William Strunk Jr.", "E. B. White"]
-      },
+      "id": "the-elements-of-style",
+      "title": "The Elements of Style",
+      "authors": ["William Strunk Jr.", "E. B. White"],
       "category": "writing",
-      "description": "Rewrite prose for clarity, vigor, concision, and plain style.",
-      "install_path": "skills/elements-of-style",
-      "entrypoint": "skills/elements-of-style/SKILL.md",
-      "tags": ["writing", "editing", "style", "prose"]
+      "description": "A compact guide to clear, vigorous English prose.",
+      "path": "books/the-elements-of-style",
+      "skills": [
+        {
+          "id": "elements-of-style",
+          "name": "Elements of Style",
+          "description": "Rewrite prose for clarity, vigor, concision, and plain style.",
+          "install_path": "books/the-elements-of-style/skills/elements-of-style",
+          "entrypoint": "books/the-elements-of-style/skills/elements-of-style/SKILL.md",
+          "tags": ["writing", "editing", "style", "prose"]
+        }
+      ]
     },
     {
-      "id": "pitch-builder",
-      "name": "Pitch Builder",
-      "source": {
-        "title": "Pitch Anything",
-        "authors": ["Oren Klaff"]
-      },
+      "id": "pitch-anything",
+      "title": "Pitch Anything",
+      "authors": ["Oren Klaff"],
       "category": "persuasion",
-      "description": "Build persuasive pitch scripts using frame control, tension loops, and hot cognition.",
-      "install_path": "skills/pitch-builder",
-      "entrypoint": "skills/pitch-builder/SKILL.md",
-      "tags": ["pitching", "sales", "fundraising", "persuasion"]
-    },
-    {
-      "id": "pitch-review",
-      "name": "Pitch Review",
-      "source": {
-        "title": "Pitch Anything",
-        "authors": ["Oren Klaff"]
-      },
-      "category": "persuasion",
-      "description": "Review pitches, proposals, emails, and sales copy for neediness, weak framing, and cold cognition.",
-      "install_path": "skills/pitch-review",
-      "entrypoint": "skills/pitch-review/SKILL.md",
-      "tags": ["pitching", "review", "sales", "copywriting"]
-    },
-    {
-      "id": "frame-control",
-      "name": "Frame Control",
-      "source": {
-        "title": "Pitch Anything",
-        "authors": ["Oren Klaff"]
-      },
-      "category": "negotiation",
-      "description": "Prepare for meetings, negotiations, and pushback using frame control and status dynamics.",
-      "install_path": "skills/frame-control",
-      "entrypoint": "skills/frame-control/SKILL.md",
-      "tags": ["negotiation", "meetings", "frame-control", "status"]
+      "description": "A framework for pitching, frame control, tension, and high-stakes persuasion.",
+      "path": "books/pitch-anything",
+      "skills": [
+        {
+          "id": "pitch-builder",
+          "name": "Pitch Builder",
+          "description": "Build persuasive pitch scripts using frame control, tension loops, and hot cognition.",
+          "install_path": "books/pitch-anything/skills/pitch-builder",
+          "entrypoint": "books/pitch-anything/skills/pitch-builder/SKILL.md",
+          "tags": ["pitching", "sales", "fundraising", "persuasion"]
+        },
+        {
+          "id": "pitch-review",
+          "name": "Pitch Review",
+          "description": "Review pitches, proposals, emails, and sales copy for neediness, weak framing, and cold cognition.",
+          "install_path": "books/pitch-anything/skills/pitch-review",
+          "entrypoint": "books/pitch-anything/skills/pitch-review/SKILL.md",
+          "tags": ["pitching", "review", "sales", "copywriting"]
+        },
+        {
+          "id": "frame-control",
+          "name": "Frame Control",
+          "description": "Prepare for meetings, negotiations, and pushback using frame control and status dynamics.",
+          "install_path": "books/pitch-anything/skills/frame-control",
+          "entrypoint": "books/pitch-anything/skills/frame-control/SKILL.md",
+          "tags": ["negotiation", "meetings", "frame-control", "status"]
+        }
+      ]
     }
   ]
 }
-

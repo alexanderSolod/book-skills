@@ -10,22 +10,22 @@ This repository is meant to be useful to both people and agents:
 
 ## Catalog
 
-| Skill | Source | Use it for |
-| --- | --- | --- |
-| [`elements-of-style`](skills/elements-of-style/SKILL.md) | *The Elements of Style* by William Strunk Jr. and E. B. White | Rewriting prose for clarity, brevity, and vigor |
-| [`pitch-builder`](skills/pitch-builder/SKILL.md) | *Pitch Anything* by Oren Klaff | Building persuasive pitch scripts and narratives |
-| [`pitch-review`](skills/pitch-review/SKILL.md) | *Pitch Anything* by Oren Klaff | Auditing pitches, proposals, and sales copy |
-| [`frame-control`](skills/frame-control/SKILL.md) | *Pitch Anything* by Oren Klaff | Preparing for negotiation and meeting power dynamics |
+| Book | Skills |
+| --- | --- |
+| *The Elements of Style* by William Strunk Jr. and E. B. White | [`elements-of-style`](books/the-elements-of-style/skills/elements-of-style/SKILL.md) |
+| *Pitch Anything* by Oren Klaff | [`pitch-builder`](books/pitch-anything/skills/pitch-builder/SKILL.md), [`pitch-review`](books/pitch-anything/skills/pitch-review/SKILL.md), [`frame-control`](books/pitch-anything/skills/frame-control/SKILL.md) |
 
 Agents should start with [`catalog.json`](catalog.json).
 
 ## Repository Layout
 
 ```text
-skills/
-  skill-id/
-    SKILL.md
-    references/
+books/
+  book-id/
+    skills/
+      skill-id/
+        SKILL.md
+        references/
 catalog.json
 scripts/validate_catalog.py
 docs/skill-format.md
@@ -39,17 +39,18 @@ Clone the repo and copy the skill folder into your agent's skills directory:
 
 ```bash
 git clone https://github.com/alexanderSolod/book-skills.git
-cp -R book-skills/skills/elements-of-style ~/.codex/skills/
+cp -R book-skills/books/the-elements-of-style/skills/elements-of-style ~/.codex/skills/
 ```
 
 For agents, use the `install_path` field in `catalog.json`.
 
 ## Contribute A Skill
 
-1. Create a new folder under `skills/<skill-id>/`.
-2. Add `skills/<skill-id>/SKILL.md` with valid YAML frontmatter.
-3. Add the skill to `catalog.json`.
-4. Run validation:
+1. Create or choose a book folder under `books/<book-id>/`.
+2. Add a new folder under `books/<book-id>/skills/<skill-id>/`.
+3. Add `books/<book-id>/skills/<skill-id>/SKILL.md` with valid YAML frontmatter.
+4. Add the book and skill entry to `catalog.json`.
+5. Run validation:
 
 ```bash
 python3 scripts/validate_catalog.py

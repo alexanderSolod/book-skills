@@ -13,11 +13,12 @@ This repo accepts book-derived skills that are useful, narrow enough to trigger 
 ## Add A New Title
 
 1. Open an issue using the "New book skill" template.
-2. Create `skills/<skill-id>/SKILL.md`.
-3. Add optional files under `references/`, `scripts/`, or `assets/`.
-4. Add an entry to `catalog.json`.
-5. Run `python3 scripts/validate_catalog.py`.
-6. Open a pull request.
+2. Create or choose `books/<book-id>/`.
+3. Create `books/<book-id>/skills/<skill-id>/SKILL.md`.
+4. Add optional files under `references/`, `scripts/`, or `assets/`.
+5. Add the book and skill entry to `catalog.json`.
+6. Run `python3 scripts/validate_catalog.py`.
+7. Open a pull request.
 
 ## Required Skill Metadata
 
@@ -30,7 +31,7 @@ description: Use when the user needs ...
 ---
 ```
 
-The `name` must match the folder name and the `catalog.json` id.
+The `name` must match the skill folder name and the nested skill id in `catalog.json`.
 
 ## Copyright Rules
 
@@ -59,4 +60,3 @@ All PRs should explain:
 - How validation was run.
 
 Maintainers may ask for narrower scope, clearer trigger descriptions, or removal of source text.
-
